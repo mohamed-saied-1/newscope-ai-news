@@ -1,0 +1,378 @@
+﻿{
+    "project":  "NEWSCOPE",
+    "package_created_at":  "2026-12-15T03:55:41+02:00",
+    "source_folder_name":  "newscope",
+    "file_count":  74,
+    "files":  [
+                  {
+                      "path":  ".editorconfig",
+                      "size_bytes":  198,
+                      "sha256":  "02015F1E6B05A0C7AF57ADAADDC5D5C8C11C9ECF202FA173F692C6265A67A5C4"
+                  },
+                  {
+                      "path":  ".gitattributes",
+                      "size_bytes":  145,
+                      "sha256":  "375D69F547E8EEEF2B9BBD8FCDE8B1FDC5D5C9EB35D24D2702A1F9BDBC0A202D"
+                  },
+                  {
+                      "path":  ".gitignore",
+                      "size_bytes":  848,
+                      "sha256":  "D7ED693D44B48925DA81C407C6266624F56E069FD1A9CC0074422E99C724AB59"
+                  },
+                  {
+                      "path":  ".pre-commit-config.yaml",
+                      "size_bytes":  384,
+                      "sha256":  "CFCF1FAE58C88D37E745A3C8AE73ED0CD9A43A9A4302F85718EA1748F3E7AD29"
+                  },
+                  {
+                      "path":  "CITATION.cff",
+                      "size_bytes":  356,
+                      "sha256":  "F49676DE290F827B8EC00ED0CE1FD9BC6AA0C8135273823A6D9E232EDAE94931"
+                  },
+                  {
+                      "path":  "CODE_OF_CONDUCT.md",
+                      "size_bytes":  751,
+                      "sha256":  "BEEB048E0AC69C906232208A0B1240EB80BDEECB22B82037E7689388BFB1D43C"
+                  },
+                  {
+                      "path":  "Collect-NEWSCOPE-For-GitHub.ps1",
+                      "size_bytes":  6228,
+                      "sha256":  "7734F2C7AC988982D2902C00EEA763920B063A59D64B5E8ECD7678027381B927"
+                  },
+                  {
+                      "path":  "CONTRIBUTING.md",
+                      "size_bytes":  952,
+                      "sha256":  "448EF6387062456B341AE3514A57DE64C47D9D752D30FBC12E3D2DC2ABEF30E1"
+                  },
+                  {
+                      "path":  "LICENSE",
+                      "size_bytes":  1069,
+                      "sha256":  "663522C9A611D27DA230F9A05087B3B417C9AE19895082830A2F68B9506115EA"
+                  },
+                  {
+                      "path":  "PUSH_CHECKLIST.md",
+                      "size_bytes":  880,
+                      "sha256":  "ECF031D0BE3F3DB1C7C14D6579C88606711020831958848C200E26391056FF1F"
+                  },
+                  {
+                      "path":  "README",
+                      "size_bytes":  205,
+                      "sha256":  "5A1155E644F636990403ACDFB3330234FB0F176E5EB46558FBB7F53FCC1306AB"
+                  },
+                  {
+                      "path":  "README.md",
+                      "size_bytes":  10635,
+                      "sha256":  "BF7706385F81567509C02B1289D5BA82D796BB22AEF52051294758531FB227B5"
+                  },
+                  {
+                      "path":  "README_AR.md",
+                      "size_bytes":  1213,
+                      "sha256":  "0FBD265B89CE6BCEB70C71C90CAA97BCC96FA47011F60B3707AD17476931C9A9"
+                  },
+                  {
+                      "path":  "REPOSITORY_METADATA.md",
+                      "size_bytes":  1003,
+                      "sha256":  "1F2542E040B1BC64381AF6B10D9E61CE405E8B3E3344A9B93347B668E05CF8F6"
+                  },
+                  {
+                      "path":  "SECURITY.md",
+                      "size_bytes":  569,
+                      "sha256":  "7FBA3EF3E775D0764773A518085DB0838D6E2F8B5B721BC004D50AA03C98426B"
+                  },
+                  {
+                      "path":  ".githooks/commit-msg",
+                      "size_bytes":  387,
+                      "sha256":  "A15D672DBFAFB7924A6C39AB66AE72DE42FD349290628B51BD5BC27C72B0B260"
+                  },
+                  {
+                      "path":  ".githooks/pre-commit",
+                      "size_bytes":  882,
+                      "sha256":  "3B2A1FB288417B16BBBE4DACBFD10362E4E66AAD40867CE06262BD261205BF65"
+                  },
+                  {
+                      "path":  ".githooks/pre-push",
+                      "size_bytes":  167,
+                      "sha256":  "F897F4F6A59A5DC2972FF26B2B42639A461DC1DECAD7625AA4F786743A940110"
+                  },
+                  {
+                      "path":  ".github/CODEOWNERS",
+                      "size_bytes":  100,
+                      "sha256":  "5C0ADA7D0907E36F966E356AB7C51AD3392D1C52CDAB9FF8BCB63918C65E1AA6"
+                  },
+                  {
+                      "path":  ".github/dependabot.yml",
+                      "size_bytes":  288,
+                      "sha256":  "B671E09BD07659BBDA54206C32CE026B7DD07C0FC0DA6BB970AA7525B39D6034"
+                  },
+                  {
+                      "path":  ".github/labeler.yml",
+                      "size_bytes":  403,
+                      "sha256":  "2022A9B4CFEA69F61054D4717301DA51C0F06FD4BDFE44B3C025A9A3D2E7618D"
+                  },
+                  {
+                      "path":  ".github/PULL_REQUEST_TEMPLATE.md",
+                      "size_bytes":  684,
+                      "sha256":  "22348473FC8936C944333F9CDE0E229CFC2135F4AD445E7FE69261E4D4BD8987"
+                  },
+                  {
+                      "path":  ".github/ISSUE_TEMPLATE/bug_report.yml",
+                      "size_bytes":  991,
+                      "sha256":  "B7452722D438400FEAA26AF17A8D5D98A74702E9D1EF4252EA111159057D528C"
+                  },
+                  {
+                      "path":  ".github/ISSUE_TEMPLATE/feature_request.yml",
+                      "size_bytes":  532,
+                      "sha256":  "B8B45FF5CBACF2D72069B3E82DF19221DAC8BDF2E8A4F409C511075972C54BD7"
+                  },
+                  {
+                      "path":  ".github/workflows/codeql.yml",
+                      "size_bytes":  744,
+                      "sha256":  "3733719E52288C4E734FFB9428C436CC8795FBBE959AC895A32A4E0EBA50AEC4"
+                  },
+                  {
+                      "path":  ".github/workflows/labeler.yml",
+                      "size_bytes":  350,
+                      "sha256":  "FCB829046830F6C4308A499F8CC625E34B1B014F9E25CC4FBBC452B4AF37BA94"
+                  },
+                  {
+                      "path":  ".github/workflows/quality.yml",
+                      "size_bytes":  1576,
+                      "sha256":  "E311AA86CB2A974BECA6A45D066641D5DA62DC7B109468449F38B2A82803B89C"
+                  },
+                  {
+                      "path":  ".github/workflows/release.yml",
+                      "size_bytes":  410,
+                      "sha256":  "1B84A2EB75E7FF736317DA0179B8D480875AEE1F5DD890B8F69F59E839F1BF14"
+                  },
+                  {
+                      "path":  "assets/branding/newscope-banner.jpg",
+                      "size_bytes":  139052,
+                      "sha256":  "D493692F6168D33C67E4BFCE06953E1F56CCA49EC8862FEA2B187DF89E21F993"
+                  },
+                  {
+                      "path":  "assets/charts/ag-news-classes.svg",
+                      "size_bytes":  2294,
+                      "sha256":  "03456A08940A582C5233D97374F85DDA7D3D93093BBBE7F155E4BB584373FFB9"
+                  },
+                  {
+                      "path":  "assets/charts/reported-test-accuracy.svg",
+                      "size_bytes":  2503,
+                      "sha256":  "FFF00A17D20CDB0261C2D4152669815980E33E52ACD317C6FA4B99BFF2AAC643"
+                  },
+                  {
+                      "path":  "assets/screenshots/01-overview.png",
+                      "size_bytes":  1385067,
+                      "sha256":  "1986604E85F5BC9089CEA19CD202CA7EB45C8938447FF77E05E1214CCEBD85D0"
+                  },
+                  {
+                      "path":  "assets/screenshots/02-model-arena.png",
+                      "size_bytes":  850648,
+                      "sha256":  "16B7BD2AAE920DE82D32AB4B1E49793BDFED9FD9A8A8CBC444FCA687F597122F"
+                  },
+                  {
+                      "path":  "assets/screenshots/03-analytics.png",
+                      "size_bytes":  744195,
+                      "sha256":  "E3ED13AEBA7B11939BC8A6E64C4D630051E18D4412E9CD776F18B90CB66C0F7D"
+                  },
+                  {
+                      "path":  "assets/screenshots/04-exported-test-metrics.png",
+                      "size_bytes":  766523,
+                      "sha256":  "2DC4FD0C86444FCE48BBF3B9F505078386E2094D4AC4DF7F1F82E6CCFFC1284F"
+                  },
+                  {
+                      "path":  "assets/screenshots/README.md",
+                      "size_bytes":  326,
+                      "sha256":  "562A584A9C9D900721BCC092440C33A4EDB16E9FAD42B5041E528358924E8A79"
+                  },
+                  {
+                      "path":  "backend/README.md",
+                      "size_bytes":  507,
+                      "sha256":  "EF8B74C17A6CCA07B82116A12E705223905BA7007C41126F28D0D69B212513FE"
+                  },
+                  {
+                      "path":  "docs/ARCHITECTURE.md",
+                      "size_bytes":  1415,
+                      "sha256":  "4EFBA5F8161EA537E89141BAA03DC2D15E97E6CC4F10C65E2FB58B29BACB5309"
+                  },
+                  {
+                      "path":  "docs/DATASET_AND_METHODOLOGY.md",
+                      "size_bytes":  1585,
+                      "sha256":  "FD965DDB9F2A3E3E87DEA796B385F33EE4D28E5324D1C203D6ED784275323622"
+                  },
+                  {
+                      "path":  "docs/GITHUB_DESKTOP.md",
+                      "size_bytes":  1934,
+                      "sha256":  "304CCD26B18FBE969B6E5580F14A27BCA4ED0D4FBEC398B4840A541536380417"
+                  },
+                  {
+                      "path":  "docs/MODEL_CARD.md",
+                      "size_bytes":  1374,
+                      "sha256":  "BCED5B737C4A4CEEE4988F513575ABD21C0AAA7B402D44624137DC43366636AC"
+                  },
+                  {
+                      "path":  "docs/REPRODUCIBILITY.md",
+                      "size_bytes":  885,
+                      "sha256":  "9B51C4FB5B8B8F180D903A43081A02357F2AAE4A48133C9C86F8E50AC306C18F"
+                  },
+                  {
+                      "path":  "docs/RESULTS.md",
+                      "size_bytes":  1436,
+                      "sha256":  "9C6C3B975687420117E8EFDCCE13FACA7BAE6EBBE0A67A1A2E41703C114DE9D9"
+                  },
+                  {
+                      "path":  "frontend/README.md",
+                      "size_bytes":  294,
+                      "sha256":  "1B0D3919F4166898478443872F9EA6511F8F6A48DBCFAABEDDC74230EAD0D70A"
+                  },
+                  {
+                      "path":  "frontend/dist/favicon.svg",
+                      "size_bytes":  476,
+                      "sha256":  "84FDF6155FCF1A5B9FB0F014F3C56477ADE9E48E0618A4FD265436912492D6AE"
+                  },
+                  {
+                      "path":  "frontend/dist/index.html",
+                      "size_bytes":  705,
+                      "sha256":  "81EB8F5C137C13939A1E1F8F437C1265D927F5FA55CC041F9204E52BC86122FD"
+                  },
+                  {
+                      "path":  "frontend/dist/art/city-skyline.webp",
+                      "size_bytes":  11252,
+                      "sha256":  "9324D244C5851F578893537A4D6F87F48AAE0E189FFC24C00423FF292C977E2B"
+                  },
+                  {
+                      "path":  "frontend/dist/art/hero-art.webp",
+                      "size_bytes":  84620,
+                      "sha256":  "0D104ABA38735AFB3CE7CFD604EC3C7F0464924AAF0BC9E9F8543E9CD36A014A"
+                  },
+                  {
+                      "path":  "frontend/dist/art/logo-globe.webp",
+                      "size_bytes":  4676,
+                      "sha256":  "5E91EE1C3D424E496469E1EC5AB5B32732781638A4BE7BDFE1245D9D2AFFF665"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/About-B2tlYNk-.js",
+                      "size_bytes":  3032,
+                      "sha256":  "E63817C307F753A055A14D6E3740AD5330D62E98C0E22C32B4AA4E27389ED20F"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/Analytics-DvmkSDAO.js",
+                      "size_bytes":  7585,
+                      "sha256":  "96A18709378B697F1DE81AB8CE817935D0B52A38CDBC31155712F98E3C0AB4AE"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/Arena-GG_2LRXt.js",
+                      "size_bytes":  35244,
+                      "sha256":  "7BC25207F6E84E6435EA92C055CD16DABCFE2F40BD572C05653AA0D202320A0E"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/Classifier-DFkimTIG.js",
+                      "size_bytes":  10863,
+                      "sha256":  "E57431C5FDCA555ADE59F813AA1C422D7AA47A1BE025220945DD4CAF8D2E7C3B"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/ConfusionMatrix-N1mVw1gS.js",
+                      "size_bytes":  458290,
+                      "sha256":  "8A1194913ED72D77F267D37D7BDE4B842ED1E3B2E3F5CF5D74B6F4CAADA3A7B1"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/Dataset-B7YnbKkH.js",
+                      "size_bytes":  9395,
+                      "sha256":  "D21AF7CD1F7E0D9794B60C4F098882CFD7D0EB78D7FDA751D25666DF6A1A5A3D"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/download-DrLNRxy4.js",
+                      "size_bytes":  266,
+                      "sha256":  "4ADB048334A94B0D2212FDD1D302BB18A75072EDDF5B71CF662FA8C8875CAAD1"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/index-BsSs_B10.js",
+                      "size_bytes":  485902,
+                      "sha256":  "77C0AF2DB70FE21B2D7081C6948809718A9752299BC47A9B1E3665334AD88E4D"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/index-CK4d59-_.css",
+                      "size_bytes":  43844,
+                      "sha256":  "A98997009475E12CC35F867E9F647B96BB064F2A4042B095A5E2AD7AF0116E7A"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2",
+                      "size_bytes":  14352,
+                      "sha256":  "447C49583B1B735CC6F566151DB1D24354CEC41076C55DD98455CFBDE9E806C1"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/manrope-greek-wght-normal-DYTlBpHj.woff2",
+                      "size_bytes":  9268,
+                      "sha256":  "E507C109C31789B33994646B457EE288639324516357250607C9B1398186E069"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2",
+                      "size_bytes":  15160,
+                      "sha256":  "2F7335119075B2079F1D882530BBC18728461612BF90743203D73A74A48F4D9B"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2",
+                      "size_bytes":  24532,
+                      "sha256":  "8C2DEF024C1BF31AACF3624AE3C4D701269B4EC3DC765C04830839F0D36B2D9E"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2",
+                      "size_bytes":  8388,
+                      "sha256":  "DBF64D973B3987844DF30992C93F47D24AC8935EE8C9B1E320942AEB1B367703"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/Reports-D5E-PRfr.js",
+                      "size_bytes":  4074,
+                      "sha256":  "914BFFD15BF7296FA07EA20199DAEDC4E74BA5E1CF2DD320EC89A3FECB54E367"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/Segmented-P8kjQpeR.js",
+                      "size_bytes":  896,
+                      "sha256":  "5B29AAC04D8D1A44CB1023099F7D3804F44824F137A32DADDC6E39338B7BDD53"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/sora-latin-ext-wght-normal-CawQDOvP.woff2",
+                      "size_bytes":  15548,
+                      "sha256":  "C163C536F68BEFD99A83D4F17E8B88030E7F54229688A45C44F70C7149DB7385"
+                  },
+                  {
+                      "path":  "frontend/dist/assets/sora-latin-wght-normal-DdqRvwsR.woff2",
+                      "size_bytes":  33652,
+                      "sha256":  "FA26406EEDA9A3C6EC3D9EA8813C3045D6DC755E30C716D5C094E8EF43BE5A7F"
+                  },
+                  {
+                      "path":  "model_artifacts/README.md",
+                      "size_bytes":  371,
+                      "sha256":  "0925F60DE192F1AD9AA0EECC182FE0CAA978E6B4B18904315BA10F76650D63C9"
+                  },
+                  {
+                      "path":  "notebooks/ag-news-rnn-gru-lstm.ipynb",
+                      "size_bytes":  41274,
+                      "sha256":  "A83A9B2D3CEE535340DDB5F7C7542B9B69A50064B4F81497CCF0E889030AC8F1"
+                  },
+                  {
+                      "path":  "prompts/claude-build-prompt.md",
+                      "size_bytes":  13032,
+                      "sha256":  "F666E8919026C006972C4E424A3C3D103B13E3F1CEDAFB63504DED2E2A6ACF8B"
+                  },
+                  {
+                      "path":  "reports/README.md",
+                      "size_bytes":  384,
+                      "sha256":  "00768C98C86444BC497D416BC826E5B7BF7E0662EDF3C9B222DB45979F78E88D"
+                  },
+                  {
+                      "path":  "scripts/Collect-NEWSCOPE-For-GitHub.ps1",
+                      "size_bytes":  6228,
+                      "sha256":  "7734F2C7AC988982D2902C00EEA763920B063A59D64B5E8ECD7678027381B927"
+                  },
+                  {
+                      "path":  "scripts/Install-GitHooks.ps1",
+                      "size_bytes":  1037,
+                      "sha256":  "BDC410B2BAB773B352B46638BFB179FFB0A87A89E956D0BA25FDB14D6AF90CD9"
+                  },
+                  {
+                      "path":  "scripts/validate_repository.py",
+                      "size_bytes":  1603,
+                      "sha256":  "C37533D892008506B0D6348F8EF78B28CE0D6C3FE8DEA13FB3CC3D5411B6800D"
+                  }
+              ]
+}

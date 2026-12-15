@@ -1,0 +1,66 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+# Frontend
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+.next/
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+secrets.*
+# Data and generated artifacts
+data/raw/
+data/processed/
+datasets/
+*.parquet
+*.arrow
+*.feather
+*.sqlite
+*.db
+*.log
+# Model weights - publish as release/model registry assets when appropriate
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.tmp
+# Archives and local collection outputs
+*.7z
+*.tar
+*.tar.gz
+*.zip
+NEWSCOPE_SOURCE_COLLECTION_*.zip
+NEWSCOPE_SOURCE_COLLECTION_*/

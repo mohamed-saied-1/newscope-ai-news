@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use NEWSCOPE in academic work, please cite this repository and the AG News dataset."
+title: "NEWSCOPE: AI News Intelligence Studio"
+authors:
+  - family-names: "Said"
+    given-names: "Mohamed"
+version: "0.1.0"
+type: software
+license: MIT
+repository-code: "https://github.com/mohamed-saied-1/newscope-ai-news-classifier"

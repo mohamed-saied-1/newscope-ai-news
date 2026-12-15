@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a reproducible NEWSCOPE issue.
+title: "[Bug]: "
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve NEWSCOPE. Do not include private data, API keys, or confidential articles."
+  - type: input
+    id: area
+    attributes:
+      label: Affected area
+      placeholder: Backend / Frontend / Notebook / Inference
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and logs
+      description: Include Python, PyTorch, browser, OS, and device details. Remove secrets first.

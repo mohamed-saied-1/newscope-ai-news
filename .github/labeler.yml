@@ -1,0 +1,14 @@
+"area: backend":
+  - changed-files:
+      - any-glob-to-any-file: "backend/**"
+"area: frontend":
+  - changed-files:
+      - any-glob-to-any-file: "frontend/**"
+"area: ml":
+  - changed-files:
+      - any-glob-to-any-file: "notebooks/**"
+      - any-glob-to-any-file: "model_artifacts/**"
+      - any-glob-to-any-file: "reports/**"
+"area: docs":
+  - changed-files:
+      - any-glob-to-any-file: "**/*.md"

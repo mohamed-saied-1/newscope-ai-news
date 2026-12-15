@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Reject whitespace errors in the staged diff.
+git diff --cached --check
+
+while IFS= read -r -d '' file; do
+  lower="${file,,}"
+  case "$lower" in
+    .env|*/.env|.env.*|*/.env.*|*credentials.json|*service-account*.json|*.pem|*.p12|*.pfx|*.key|*secret*)
+      echo "Blocked sensitive-looking file: $file" >&2
+      echo "Remove it from the commit and use an .env.example template instead." >&2
+      exit 1
+      ;;
+  esac
+  if [[ -f "$file" ]]; then
+    size=$(wc -c < "$file")
+    if (( size > 52428800 )); then
+      echo "Blocked file larger than 50 MiB: $file" >&2
+      echo "Use Git LFS or a release asset for large model artifacts." >&2
+      exit 1
+    fi
+  fi
+done < <(git diff --cached --name-only -z)
+
+if command -v python >/dev/null 2>&1 && [[ -f scripts/validate_repository.py ]]; then
+  python scripts/validate_repository.py
+fi
